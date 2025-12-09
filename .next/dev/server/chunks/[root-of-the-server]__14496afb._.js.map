@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///E:/ai-cycling/app/api/amap/config/route.ts"],"sourcesContent":["// 高德地图 API 配置路由 - 返回安全令牌用于前端 JS API\nimport { NextResponse } from \"next/server\"\n\nexport async function GET() {\n  // 从环境变量获取高德地图密钥\n  const key = process.env.AMAP_JS_KEY || \"\"\n  const securityJsCode = process.env.AMAP_SECURITY_JS_CODE || \"\"\n\n  // 仅返回必要的配置信息\n  return NextResponse.json({\n    key,\n    securityJsCode,\n    // 提示用户配置 API Key\n    configured: !!key,\n  })\n}\n"],"names":[],"mappings":"AAAA,oCAAoC;;;;;AACpC;;AAEO,eAAe;IACpB,gBAAgB;IAChB,MAAM,MAAM,QAAQ,GAAG,CAAC,WAAW,IAAI;IACvC,MAAM,iBAAiB,QAAQ,GAAG,CAAC,qBAAqB,IAAI;IAE5D,aAAa;IACb,OAAO,+QAAY,CAAC,IAAI,CAAC;QACvB;QACA;QACA,iBAAiB;QACjB,YAAY,CAAC,CAAC;IAChB;AACF"}}]
+}
